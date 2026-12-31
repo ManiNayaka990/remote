@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<body style="background:#111;color:white;font-size:28px">
+  <h2>TV Remote Test</h2>
+  <div id="output">Press any remote button</div>
+
+  <script>
+    document.addEventListener("keydown", (e) => {
+      document.getElementById("output").innerHTML =
+        "Key: " + e.key +
+        "<br>Code: " + e.keyCode;
+    });
+  </script>
+</body>
+</html>
